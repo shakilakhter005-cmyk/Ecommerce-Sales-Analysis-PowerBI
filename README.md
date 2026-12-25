@@ -4,7 +4,9 @@ This project focuses on analyzing e-commerce sales data using Microsoft Power BI
 The dashboard provides insights into sales performance, total profit, orders, products, payment methods, and city-wise sales.
 The main objective is to understand business performance and identify useful insights from sales data.
 ## Dashboard Preview
-![E-commerce Sales Dashboard](Images/dashboard_preview.png)
+
+![E-commerce Sales Dashboard](./Images/dashboard_preview.png)
+
 ## Key Performance Indicators (KPIs)
 | KPI | Value |
 |---|---:|
